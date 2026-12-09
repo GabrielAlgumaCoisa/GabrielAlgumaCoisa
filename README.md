@@ -4,7 +4,7 @@
   <img src="assets/hi.gif" width="4%">
 </h1>
 
-<p align="end">README.MD 1.0.1</p>
+<p align="end">README.MD 1.0.2</p>
 <p align="center">
   ■ I like building things, understanding how they work, and making them my own ■
 <br>
@@ -61,7 +61,7 @@
       <br>
     </td>
     <td width="50%" valign="top">
-      <kbd>&nbsp;> RPG project_&nbsp;</kbd>
+      <kbd>&nbsp;> My RPG project_&nbsp;</kbd>
       <br><br>
       A RPG system and universe that I am working on.
       <br><br>
