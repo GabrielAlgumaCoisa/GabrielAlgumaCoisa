@@ -94,23 +94,28 @@
 ![VSCode](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjRjBGNkZDIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+VmlzdWFsIFN0dWRpbyBDb2RlPC90aXRsZT48cGF0aCBkPSJNMjMuMTUgMi41ODdMMTguMjEuMjFhMS40OTQgMS40OTQgMCAwIDAtMS43MDUuMjlsLTkuNDYgOC42My00LjEyLTMuMTI4YS45OTkuOTk5IDAgMCAwLTEuMjc2LjA1N0wuMzI3IDcuMjYxQTEgMSAwIDAgMCAuMzI2IDguNzRMMy44OTkgMTIgLjMyNiAxNS4yNmExIDEgMCAwIDAgLjAwMSAxLjQ3OUwxLjY1IDE3Ljk0YS45OTkuOTk5IDAgMCAwIDEuMjc2LjA1N2w0LjEyLTMuMTI4IDkuNDYgOC42M2ExLjQ5MiAxLjQ5MiAwIDAgMCAxLjcwNC4yOWw0Ljk0Mi0yLjM3N0ExLjUgMS41IDAgMCAwIDI0IDIwLjA2VjMuOTM5YTEuNSAxLjUgMCAwIDAtLjg1LTEuMzUyem0tNS4xNDYgMTQuODYxTDEwLjgyNiAxMmw3LjE3OC01LjQ0OHYxMC44OTZ6Ii8+PC9zdmc+)
 <br>
 
+
+
 <table align="center">
   <tr>
     <td width="50%" valign="top">
       <kbd>&nbsp;> listening_&nbsp;</kbd>
       <br><br>
       <a href="https://open.spotify.com/user/31bs7j22wouj4ylezj4x24tahwme">
-      <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31bs7j22wouj4ylezj4x24tahwme&amp;count=3&amp;width=360&amp;radius=0&amp;profile=off&amp;username=off&amp;footer=wave" alt="Spotify recently played" width="600" />
+        <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31bs7j22wouj4ylezj4x24tahwme&amp;count=3&amp;width=360&amp;radius=0&amp;profile=off&amp;username=off&amp;footer=wave" alt="Spotify recently played" width="100%" />
       </a>
     </td>
     <td width="50%" valign="top">
-      <kbd>&nbsp;> links_&nbsp;</kbd>
+      <kbd>&nbsp;> activity_&nbsp;</kbd>
       <br><br>
-      • <a href="https://gabrielalgumacoisa.github.io/RPG-F-F/">RPG website</a><br>
-      • <a href="https://gabrielalgumacoisa.github.io/Portifolio/contato.html">contact</a>
+      <a href="https://github.com/GabrielAlgumaCoisa">
+        <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=GabrielAlgumaCoisa&amp;theme=high-contrast&amp;bg_color=0d1117&amp;title_color=f0f6fc&amp;color=f0f6fc&amp;line=f0f6fc&amp;point=f0f6fc&amp;area_color=f0f6fc&amp;area=true&amp;hide_border=true&amp;days=30&amp;radius=0&amp;height=300" alt="GitHub activity graph" width="100%" />
+      </a>
     </td>
   </tr>
 </table>
+
+
 <br>
 <p align="left">
   <img src="assets/terminal-footer.svg">
